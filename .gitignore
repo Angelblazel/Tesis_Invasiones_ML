@@ -1,0 +1,27 @@
+﻿# Datos GIS crudos (>1.2 GB, exceden límite de GitHub)
+data/raw/
+
+# Dependencias y builds de Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Entornos y cachés de Python / OSMnx
+.venv/
+venv/
+__pycache__/
+*.pyc
+cache/
+scripts/cache/
+
+# Artículos PDF bibliográficos pesados (conserva docs/*.md)
+docs/*.pdf
+
+# Skills locales del agente y temporales del SO
+.agent/
+.DS_Store
+Thumbs.db
+*.log
+
+# Notas internas de arquitectura y diagnóstico
+GRAPH_REPORT.md
+INFORME_DIAGNOSTICO_Y_PLAN_GEMINI.md

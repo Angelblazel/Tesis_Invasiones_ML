@@ -1,0 +1,32 @@
+{
+  "target": "RIESGO_ALTO",
+  "n_features": 8,
+  "features": [
+    "DIST_HUAICO",
+    "DIST_CALLE",
+    "DIST_COLEGIO",
+    "DIST_COMISARIA",
+    "DIST_TUBERIA_AGUA",
+    "shape_Area",
+    "shape_leng",
+    "T_TOTAL"
+  ],
+  "umbral_operativo": 0.7,
+  "columnas_excluidas": [
+    "CONTEO_PELIGROS",
+    "Latitud",
+    "Longitud",
+    "Mz",
+    "PENDIENTE_MEDIA",
+    "POB_TOTAL",
+    "T_HOMBRES",
+    "T_MUJERES",
+    "VIV_TOTAL",
+    "cod_dist",
+    "estado",
+    "nom_local",
+    "objectid",
+    "objectid_1",
+    "shape_Le_1"
+  ]
+}
